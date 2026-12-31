@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" role="img">
+<title>Gate remote LY-BENIN2-4VA, functional schematic</title>
+<desc>Functional block schematic of a 433 MHz gate remote: 12 V battery, buttons, encoder IC, RF oscillator with SAW resonator and PCB loop antenna.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<style>
+text{font-family:Segoe UI,Arial,sans-serif}
+.th{font-size:14px;font-weight:600;fill:#2C2C2A}
+.ts{font-size:12px;fill:#5F5E5A}
+.arr{stroke:#5F5E5A;stroke-width:1.5;fill:none}
+.g rect{fill:#F1EFE8;stroke:#5F5E5A}
+.p rect{fill:#EEEDFE;stroke:#534AB7}
+.r rect{fill:#E1F5EE;stroke:#0F6E56}
+</style>
+</defs>
+<rect x="0" y="0" width="680" height="400" fill="#FFFFFF"/>
+
+<g class="g"><rect x="40" y="40" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="125" y="58" text-anchor="middle" dominant-baseline="central">Battery A23, 12 V</text>
+<text class="ts" x="125" y="78" text-anchor="middle" dominant-baseline="central">pads U+ / U-</text></g>
+
+<g class="g"><rect x="255" y="40" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="340" y="58" text-anchor="middle" dominant-baseline="central">Q1 (mark M6)</text>
+<text class="ts" x="340" y="78" text-anchor="middle" dominant-baseline="central">PNP switch, assumed</text></g>
+
+<g class="g"><rect x="470" y="40" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="555" y="58" text-anchor="middle" dominant-baseline="central">LED D2</text>
+<text class="ts" x="555" y="78" text-anchor="middle" dominant-baseline="central">transmit indicator</text></g>
+
+<g class="g"><rect x="40" y="160" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="125" y="178" text-anchor="middle" dominant-baseline="central">Buttons S1, S2</text>
+<text class="ts" x="125" y="198" text-anchor="middle" dominant-baseline="central">S3, S4 not fitted</text></g>
+
+<g class="p"><rect x="255" y="160" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="340" y="178" text-anchor="middle" dominant-baseline="central">U1, 8-pin encoder</text>
+<text class="ts" x="340" y="198" text-anchor="middle" dominant-baseline="central">type not verified</text></g>
+
+<g class="g"><rect x="470" y="160" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="555" y="178" text-anchor="middle" dominant-baseline="central">Header JP1</text>
+<text class="ts" x="555" y="198" text-anchor="middle" dominant-baseline="central">G, D, CL, V pads</text></g>
+
+<g class="r"><rect x="40" y="280" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="125" y="298" text-anchor="middle" dominant-baseline="central">XL1, marked R433</text>
+<text class="ts" x="125" y="318" text-anchor="middle" dominant-baseline="central">433.92 MHz SAW</text></g>
+
+<g class="r"><rect x="255" y="280" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="340" y="298" text-anchor="middle" dominant-baseline="central">Q3 (mark R25)</text>
+<text class="ts" x="340" y="318" text-anchor="middle" dominant-baseline="central">RF oscillator</text></g>
+
+<g class="r"><rect x="470" y="280" width="170" height="56" rx="8" stroke-width="0.5"/>
+<text class="th" x="555" y="298" text-anchor="middle" dominant-baseline="central">PCB loop antenna</text>
+<text class="ts" x="555" y="318" text-anchor="middle" dominant-baseline="central">with L1, L3, C3-C6</text></g>
+
+<line class="arr" x1="210" y1="68" x2="251" y2="68" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<line class="arr" x1="425" y1="68" x2="466" y2="68" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<line class="arr" x1="340" y1="96" x2="340" y2="156" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<text class="ts" x="352" y="130">switched 12 V</text>
+<line class="arr" x1="210" y1="188" x2="251" y2="188" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<line class="arr" x1="429" y1="188" x2="466" y2="188" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<line class="arr" x1="340" y1="216" x2="340" y2="276" marker-end="url(#arrow)"/>
+<text class="ts" x="352" y="250">data, via R14 (1 k)</text>
+<line class="arr" x1="210" y1="308" x2="251" y2="308" marker-end="url(#arrow)"/>
+<line class="arr" x1="425" y1="308" x2="466" y2="308" marker-end="url(#arrow)"/>
+
+<line class="arr" x1="40" y1="372" x2="80" y2="372"/>
+<text class="ts" x="90" y="376">read from the board</text>
+<line class="arr" x1="260" y1="372" x2="300" y2="372" stroke-dasharray="4 4"/>
+<text class="ts" x="310" y="376">assumed connection</text>
+</svg>

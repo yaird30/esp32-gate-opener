@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260" role="img">
+<title>Wiring: ESP32 to relay module to gate remote</title>
+<desc>Three wires from the ESP32 (3V3, GND, P4) to the relay module inputs (DC+, DC-, IN), and two wires from the relay COM and NO terminals to the two contacts of the gate button in the remote.</desc>
+<defs><style>
+text{font-family:Segoe UI,Arial,sans-serif}
+.th{font-size:14px;font-weight:600;fill:#2C2C2A}
+.t{font-size:14px;fill:#2C2C2A}
+.ts{font-size:12px;fill:#5F5E5A}
+.w{stroke:#5F5E5A;stroke-width:1.5;fill:none}
+.a rect{fill:#EEEDFE;stroke:#534AB7}
+.b rect{fill:#F1EFE8;stroke:#5F5E5A}
+.c rect{fill:#E1F5EE;stroke:#0F6E56}
+</style></defs>
+<rect x="0" y="0" width="680" height="260" fill="#FFFFFF"/>
+<g class="a"><rect x="40" y="40" width="150" height="200" rx="8" stroke-width="0.5"/>
+<text class="th" x="115" y="62" text-anchor="middle" dominant-baseline="central">ESP32</text>
+<text class="t" x="180" y="90" text-anchor="end" dominant-baseline="central">3V3</text>
+<text class="t" x="180" y="140" text-anchor="end" dominant-baseline="central">GND</text>
+<text class="t" x="180" y="190" text-anchor="end" dominant-baseline="central">P4</text>
+<text class="ts" x="115" y="222" text-anchor="middle" dominant-baseline="central">powered by USB</text></g>
+<g class="b"><rect x="265" y="40" width="150" height="200" rx="8" stroke-width="0.5"/>
+<text class="th" x="340" y="62" text-anchor="middle" dominant-baseline="central">Relay module</text>
+<text class="t" x="275" y="90" dominant-baseline="central">DC+</text>
+<text class="t" x="275" y="140" dominant-baseline="central">DC-</text>
+<text class="t" x="275" y="190" dominant-baseline="central">IN</text>
+<text class="t" x="405" y="115" text-anchor="end" dominant-baseline="central">COM</text>
+<text class="t" x="405" y="165" text-anchor="end" dominant-baseline="central">NO</text>
+<text class="ts" x="340" y="222" text-anchor="middle" dominant-baseline="central">jumper on High</text></g>
+<g class="c"><rect x="490" y="40" width="150" height="200" rx="8" stroke-width="0.5"/>
+<text class="th" x="565" y="62" text-anchor="middle" dominant-baseline="central">Gate remote</text>
+<text class="t" x="500" y="115" dominant-baseline="central">button pad 1</text>
+<text class="t" x="500" y="165" dominant-baseline="central">button pad 2</text>
+<text class="ts" x="565" y="222" text-anchor="middle" dominant-baseline="central">own 12 V battery</text></g>
+<line class="w" x1="190" y1="90" x2="265" y2="90"/>
+<line class="w" x1="190" y1="140" x2="265" y2="140"/>
+<line class="w" x1="190" y1="190" x2="265" y2="190"/>
+<line class="w" x1="415" y1="115" x2="490" y2="115"/>
+<line class="w" x1="415" y1="165" x2="490" y2="165"/>
+</svg>
